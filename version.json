@@ -1,1 +1,6 @@
-{ "version": "1.0.0", "title": "", "zip": "", "sha256": "" }
+{
+  "version": "1.0.1",
+  "title": "Riders, stars, weather, replays and six harder tricks",
+  "zip": "app-paket/frosthorn-1.0.1.zip",
+  "sha256": "b1f54b75b0732a53bec7ce0a6afcceb192627444bc9f1508d0c0b53c42be3488"
+}
